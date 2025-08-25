@@ -1,0 +1,7 @@
+# FILE: styles/themes.qss
+# ─────────────────────────────────────────────────────────────────────────────
+/* Minimal dark baseline; full Rev‑B theme will be applied later (unchanged look) */
+QWidget { background: #121212; color: #eaeaea; }
+QLineEdit, QTextEdit, QListWidget, QComboBox { background: #1e1e1e; border: 1px solid #2a2a2a; }
+QToolButton, QPushButton { background: #2a2a2a; border: 1px solid #333; padding: 6px 10px; }
+QToolButton:hover, QPushButton:hover { background: #323232; }

@@ -1,0 +1,20 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# FILE: assets/rules_sites.json
+# ─────────────────────────────────────────────────────────────────────────────
+{
+  "rules": {
+    "Popular": [
+      { "label": "ScienceDirect",   "host": "sciencedirect.com",     "base_url": "https://www.sciencedirect.com/",   "journal_url": "https://www.sciencedirect.com/journal/" },
+      { "label": "SpringerLink",    "host": "link.springer.com",     "base_url": "https://link.springer.com/",        "journal_url": "https://link.springer.com/journals" },
+      { "label": "Wiley",           "host": "onlinelibrary.wiley.com","base_url": "https://onlinelibrary.wiley.com/" },
+      { "label": "Taylor & Francis","host": "tandfonline.com",       "base_url": "https://www.tandfonline.com/" },
+      { "label": "PLOS ONE",        "host": "journals.plos.org",     "base_url": "https://journals.plos.org/plosone/" },
+      { "label": "SAGE Journals",   "host": "journals.sagepub.com",  "base_url": "https://journals.sagepub.com/" },
+      { "label": "Oxford Academic", "host": "academic.oup.com",      "base_url": "https://academic.oup.com/" },
+      { "label": "Research Square", "host": "researchsquare.com",    "base_url": "https://www.researchsquare.com/" },
+      { "label": "Hindawi",         "host": "hindawi.com",           "base_url": "https://www.hindawi.com/" },
+      { "label": "ACS Publications","host": "pubs.acs.org",          "base_url": "https://pubs.acs.org/" },
+      { "label": "Cureus",          "host": "cureus.com",            "base_url": "https://www.cureus.com/" }
+    ]
+  }
+}

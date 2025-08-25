@@ -1,0 +1,11 @@
+# FILE: assets/themes.json
+# ─────────────────────────────────────────────────────────────────────────────
+{
+  "themes": {
+    "Dark": {
+      "qss": "themes.qss",
+      "notes": "Default dark theme (Rev‑B)"
+    }
+  },
+  "default": "Dark"
+}
